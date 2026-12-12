@@ -459,7 +459,7 @@ def main():
             "https://generativelanguage.googleapis.com/"
             "v1beta/openai/"
         ),
-        max_retries=0,
+        max_retries=5,
         timeout=60
     )
 

@@ -1,0 +1,35 @@
+{
+    "model": "gemini-3.1-flash-lite",
+    "test_size": 110,
+    "results": [
+        {
+            "accuracy": 0.7454545454545455,
+            "macro_f1": 0.7560566316922249,
+            "method": "Classical ML",
+            "tickets": 110,
+            "cost_per_1000_usd": 0.0,
+            "p95_latency_ms": 10.704234999866458
+        },
+        {
+            "accuracy": 0.990909090909091,
+            "macro_f1": 0.9901710957408081,
+            "method": "zero_shot",
+            "tickets": 110,
+            "input_tokens": 8970,
+            "output_tokens": 1180,
+            "cost_per_1000_usd": 0.03647727272727272,
+            "p95_latency_ms": 9279.28124999988
+        },
+        {
+            "accuracy": 0.9818181818181818,
+            "macro_f1": 0.9782131011608624,
+            "method": "few_shot",
+            "tickets": 110,
+            "input_tokens": 27120,
+            "output_tokens": 1195,
+            "cost_per_1000_usd": 0.07793181818181817,
+            "p95_latency_ms": 6345.483640000062
+        }
+    ],
+    "recommendation": "zero_shot improved macro F1 by 23.41 percentage points. Consider LLM classification or a hybrid approach, subject to acceptable latency and production cost."
+}
