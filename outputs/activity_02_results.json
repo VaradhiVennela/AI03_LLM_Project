@@ -1,0 +1,23 @@
+[
+    {
+        "temperature": 0.7,
+        "response": "Here are three creative AI startup names, each with a different brand focus:\n\n### 1. **CogniFlow**\n*   **The Vibe:** Professional, efficient, and seamless.\n*   **Why it works:** It combines \"Cognitive\" (intelligence/thinking) with \"Flow\" (productivity/automation). It sounds like a platform designed to streamline complex workflows or integrate AI into daily business operations.\n\n### 2. **AuraLogic**\n*   **The Vibe:** Sophisticated, human-centric, and innovative.\n*   **Why it works:** \"Aura\" suggests an intuitive, atmospheric, or personalized experience, while \"Logic\" grounds it in the hard science of AI. This is a great name for a startup focused on creative AI, wellness tech, or personalized user experiences.\n\n### 3. **Synaptech**\n*   **The Vibe:** Cutting-edge, technical, and fast-paced.\n*   **Why it works:** A portmanteau of \"Synapse\" (referencing neural networks and human brain power) and \"Tech.\" It sounds established and highly functional, perfect for a company building deep-learning infrastructure or advanced algorithmic solutions.",
+        "prompt_tokens": 16,
+        "completion_tokens": 252,
+        "total_tokens": 268
+    },
+    {
+        "temperature": 0.0,
+        "response": "Here are three creative AI startup names, each with a different brand focus:\n\n### 1. **CogniFlow**\n*   **The Vibe:** Professional, efficient, and seamless.\n*   **Why it works:** It combines \"Cognition\" (intelligence/thinking) with \"Flow\" (productivity/automation). It sounds like a platform designed to streamline complex workflows or integrate AI into daily business operations.\n\n### 2. **AetherMind**\n*   **The Vibe:** Futuristic, expansive, and visionary.\n*   **Why it works:** \"Aether\" refers to the clear sky or the upper regions of air, often associated with the infinite or the unseen. It suggests an AI that is omnipresent, cloud-based, and capable of \"big picture\" thinking. It\u2019s perfect for a company focused on generative AI or advanced neural networks.\n\n### 3. **Vividly.ai**\n*   **The Vibe:** Creative, human-centric, and accessible.\n*   **Why it works:** This name leans into the \"creative\" side of AI\u2014perfect for a startup focused on image generation, video editing, or content creation. It implies that the AI brings ideas to life with clarity and color, making it feel less like a cold machine and more like a creative partner.",
+        "prompt_tokens": 16,
+        "completion_tokens": 276,
+        "total_tokens": 292
+    },
+    {
+        "temperature": 1.0,
+        "response": "Here are three creative AI startup names, each with a different brand focus:\n\n### 1. **CogniFlow**\n*   **The Vibe:** Sophisticated, streamlined, and intelligent.\n*   **Why it works:** It blends \"Cognition\" (intelligence/thought) with \"Flow\" (productivity/automation). It sounds like a platform designed to make complex tasks feel effortless and natural. Perfect for an AI automation or workflow optimization tool.\n\n### 2. **Luminary.ai**\n*   **The Vibe:** Visionary, enlightened, and premium.\n*   **Why it works:** A \"luminary\" is someone who inspires or influences others, often a leader in their field. By appending \".ai,\" it suggests your technology acts as a source of light or clarity in a sea of data, positioning your product as a top-tier, transformative solution.\n\n### 3. **Synthetixia**\n*   **The Vibe:** Modern, tech-forward, and expansive.\n*   **Why it works:** It\u2019s a creative play on \"Synthetic.\" The suffix \"-ia\" gives it a sense of place or a state of being, making it sound like an entire ecosystem or a world of generative AI capabilities. It feels ambitious and highly memorable for a company focused on generative media, code, or content.",
+        "prompt_tokens": 16,
+        "completion_tokens": 281,
+        "total_tokens": 297
+    }
+]

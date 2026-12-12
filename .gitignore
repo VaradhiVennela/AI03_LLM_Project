@@ -1,0 +1,13 @@
+@'
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+*.tmp
+outputs/activity_05_zero_shot_*.json
+outputs/activity_05_few_shot_*.json

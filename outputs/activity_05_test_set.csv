@@ -1,0 +1,111 @@
+ticket_id,ticket,category,template_group
+9,Urgent issue: Please delete my user account This happened yesterday.,Account,Please delete my user account
+14,My payment failed but money was deducted,Billing,My payment failed but money was deducted
+25,I need assistance. Please update my shipping address This happened yesterday.,Delivery,Please update my shipping address
+32,Please help. Please delete my user account This happened yesterday.,Account,Please delete my user account
+35,Please help. My payment failed but money was deducted I need a quick solution.,Billing,My payment failed but money was deducted
+47,I need assistance. Please delete my user account Please investigate.,Account,Please delete my user account
+52,"Good morning, Please update my shipping address Please investigate.",Delivery,Please update my shipping address
+53,I need assistance. The website is not loading,Technical,The website is not loading
+54,Please help. My payment failed but money was deducted Please investigate.,Billing,My payment failed but money was deducted
+57,"Good morning, My order has not arrived Can you help me?",Delivery,My order has not arrived
+59,I need assistance. My order has not arrived Please investigate.,Delivery,My order has not arrived
+60,"Good morning, The software freezes during startup Please resolve this.",Technical,The software freezes during startup
+62,Urgent issue: Please update my shipping address Please resolve this.,Delivery,Please update my shipping address
+64,"Hello, Please delete my user account Please investigate.",Account,Please delete my user account
+66,"Good morning, My order has not arrived Please resolve this.",Delivery,My order has not arrived
+77,Cannot access my billing page,Account,Cannot access my billing page
+82,I need assistance. My payment failed but money was deducted Can you help me?,Billing,My payment failed but money was deducted
+86,The website is not loading This happened yesterday.,Technical,The website is not loading
+88,My payment failed but money was deducted I need a quick solution.,Billing,My payment failed but money was deducted
+94,Unable to update payment information,Billing,Unable to update payment information
+98,Please delete my user account Can you help me?,Account,Please delete my user account
+101,Please delete my user account This happened yesterday.,Account,Please delete my user account
+102,The software freezes during startup I need a quick solution.,Technical,The software freezes during startup
+103,My payment failed but money was deducted Please investigate.,Billing,My payment failed but money was deducted
+123,Urgent issue: My payment failed but money was deducted This happened yesterday.,Billing,My payment failed but money was deducted
+127,The website is not loading I need a quick solution.,Technical,The website is not loading
+147,Urgent issue: My payment failed but money was deducted,Billing,My payment failed but money was deducted
+156,"Hello, My order has not arrived",Delivery,My order has not arrived
+157,My order has not arrived I need a quick solution.,Delivery,My order has not arrived
+170,Urgent issue: My order has not arrived,Delivery,My order has not arrived
+185,Please help. The website is not loading Please investigate.,Technical,The website is not loading
+186,"Hello, The website is not loading Please investigate.",Technical,The website is not loading
+192,"Hello, My order has not arrived Please investigate.",Delivery,My order has not arrived
+205,Please delete my user account,Account,Please delete my user account
+210,The website is not loading Can you help me?,Technical,The website is not loading
+212,Please help. My payment failed but money was deducted Please resolve this.,Billing,My payment failed but money was deducted
+220,"Good morning, The website is not loading Please resolve this.",Technical,The website is not loading
+221,Please help. Please update my shipping address Please investigate.,Delivery,Please update my shipping address
+225,I need assistance. Please update my shipping address I need a quick solution.,Delivery,Please update my shipping address
+226,"Good morning, My payment failed but money was deducted This happened yesterday.",Billing,My payment failed but money was deducted
+234,"Good morning, My payment failed but money was deducted Please investigate.",Billing,My payment failed but money was deducted
+244,Please update my shipping address This happened yesterday.,Delivery,Please update my shipping address
+250,I need assistance. Please update my shipping address Please investigate.,Delivery,Please update my shipping address
+257,I need assistance. Please delete my user account,Account,Please delete my user account
+262,Please delete my user account I need a quick solution.,Account,Please delete my user account
+266,"Good morning, Please update my shipping address Please resolve this.",Delivery,Please update my shipping address
+269,I need assistance. Please update my shipping address Please resolve this.,Delivery,Please update my shipping address
+270,Urgent issue: My payment failed but money was deducted Please investigate.,Billing,My payment failed but money was deducted
+279,Urgent issue: My order has not arrived Can you help me?,Delivery,My order has not arrived
+282,"Good morning, The website is not loading",Technical,The website is not loading
+289,Urgent issue: My order has not arrived This happened yesterday.,Delivery,My order has not arrived
+290,Please help. My order has not arrived Please investigate.,Delivery,My order has not arrived
+293,"Hello, The software freezes during startup This happened yesterday.",Technical,The software freezes during startup
+305,Please update my shipping address Please resolve this.,Delivery,Please update my shipping address
+310,"Good morning, My payment failed but money was deducted Please resolve this.",Billing,My payment failed but money was deducted
+314,Urgent issue: The software freezes during startup Can you help me?,Technical,The software freezes during startup
+317,Urgent issue: Please delete my user account I need a quick solution.,Account,Please delete my user account
+319,"Hello, My order has not arrived Please resolve this.",Delivery,My order has not arrived
+321,"Good morning, Please update my shipping address",Delivery,Please update my shipping address
+323,Urgent issue: Please delete my user account,Account,Please delete my user account
+329,The software freezes during startup Please resolve this.,Technical,The software freezes during startup
+334,Urgent issue: The software freezes during startup I need a quick solution.,Technical,The software freezes during startup
+335,Urgent issue: Please delete my user account Please investigate.,Account,Please delete my user account
+336,Urgent issue: The software freezes during startup This happened yesterday.,Technical,The software freezes during startup
+352,I need assistance. My order has not arrived This happened yesterday.,Delivery,My order has not arrived
+353,I need assistance. The website is not loading Please resolve this.,Technical,The website is not loading
+354,"Hello, Please update my shipping address",Delivery,Please update my shipping address
+359,I need assistance. The software freezes during startup Please investigate.,Technical,The software freezes during startup
+363,"Good morning, The website is not loading I need a quick solution.",Technical,The website is not loading
+373,My payment failed but money was deducted This happened yesterday.,Billing,My payment failed but money was deducted
+379,I need assistance. My payment failed but money was deducted This happened yesterday.,Billing,My payment failed but money was deducted
+382,"Good morning, Please delete my user account",Account,Please delete my user account
+384,I need assistance. The website is not loading I need a quick solution.,Technical,The website is not loading
+385,I need assistance. The software freezes during startup Please resolve this.,Technical,The software freezes during startup
+389,"Good morning, Please update my shipping address Can you help me?",Delivery,Please update my shipping address
+399,Please help. The website is not loading Can you help me?,Technical,The website is not loading
+404,"Hello, Please delete my user account Please resolve this.",Account,Please delete my user account
+405,"Hello, My payment failed but money was deducted Please investigate.",Billing,My payment failed but money was deducted
+411,Please help. My order has not arrived,Delivery,My order has not arrived
+413,"Good morning, Please delete my user account Can you help me?",Account,Please delete my user account
+418,"Hello, Please update my shipping address Can you help me?",Delivery,Please update my shipping address
+422,Urgent issue: Please update my shipping address Please investigate.,Delivery,Please update my shipping address
+435,Urgent issue: Please update my shipping address,Delivery,Please update my shipping address
+436,"Hello, Please update my shipping address This happened yesterday.",Delivery,Please update my shipping address
+442,I need assistance. Please delete my user account Please resolve this.,Account,Please delete my user account
+443,Urgent issue: My payment failed but money was deducted Can you help me?,Billing,My payment failed but money was deducted
+457,Urgent issue: Please delete my user account Can you help me?,Account,Please delete my user account
+459,I need assistance. The website is not loading Can you help me?,Technical,The website is not loading
+460,Please help. The software freezes during startup Please resolve this.,Technical,The software freezes during startup
+462,Please help. Please delete my user account I need a quick solution.,Account,Please delete my user account
+463,"Good morning, The software freezes during startup This happened yesterday.",Technical,The software freezes during startup
+466,Urgent issue: My payment failed but money was deducted I need a quick solution.,Billing,My payment failed but money was deducted
+470,"Hello, My payment failed but money was deducted Can you help me?",Billing,My payment failed but money was deducted
+474,I need assistance. The software freezes during startup This happened yesterday.,Technical,The software freezes during startup
+482,Please help. The software freezes during startup Please investigate.,Technical,The software freezes during startup
+485,My order has not arrived,Delivery,My order has not arrived
+486,I need assistance. The website is not loading This happened yesterday.,Technical,The website is not loading
+493,I need assistance. Please update my shipping address Can you help me?,Delivery,Please update my shipping address
+494,Urgent issue: Please update my shipping address This happened yesterday.,Delivery,Please update my shipping address
+496,Login application is not responding,Account,Login application is not responding
+498,Please help. The website is not loading I need a quick solution.,Technical,The website is not loading
+506,"Good morning, The website is not loading This happened yesterday.",Technical,The website is not loading
+516,"Good morning, My payment failed but money was deducted Can you help me?",Billing,My payment failed but money was deducted
+528,Please help. The software freezes during startup Can you help me?,Technical,The software freezes during startup
+548,I need assistance. Please delete my user account This happened yesterday.,Account,Please delete my user account
+550,The software freezes during startup,Technical,The software freezes during startup
+553,The software freezes during startup This happened yesterday.,Technical,The software freezes during startup
+556,Urgent issue: The website is not loading,Technical,The website is not loading
+557,"Hello, My payment failed but money was deducted Please resolve this.",Billing,My payment failed but money was deducted
+561,"Hello, My order has not arrived This happened yesterday.",Delivery,My order has not arrived

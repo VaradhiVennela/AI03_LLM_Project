@@ -1,0 +1,11 @@
+openai
+python-dotenv
+openai
+python-dotenv
+pydanticopenai
+python-dotenv
+pydantic
+pandas
+scikit-learn
+joblib
+pytest

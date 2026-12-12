@@ -1,0 +1,19 @@
+[
+    {
+        "type": "tool_call",
+        "function": "get_exchange_rate",
+        "arguments": {
+            "currency": "USD"
+        },
+        "result": {
+            "currency": "USD",
+            "target_currency": "INR",
+            "rate": 85.0,
+            "source": "simulated_demo_data"
+        }
+    },
+    {
+        "type": "final_response",
+        "content": "Using the simulated exchange rate of 85.0 INR per 1 USD, 500 USD is equal to 42,500 INR.\n\n*(Please note: This exchange rate is simulated for demonstration purposes.)*"
+    }
+]

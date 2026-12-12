@@ -1,0 +1,409 @@
+{
+    "model": "gemini-3.1-flash-lite",
+    "summary": {
+        "v1": {
+            "total_tests": 5,
+            "average_accuracy": 88.57,
+            "average_tokens": 195.6,
+            "average_latency": 1.967
+        },
+        "v2": {
+            "total_tests": 5,
+            "average_accuracy": 100.0,
+            "average_tokens": 628.8,
+            "average_latency": 2.383
+        }
+    },
+    "detailed_results": [
+        {
+            "test_id": 1,
+            "prompt_version": "v1",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-101 from TechNova Solutions\n        to ABC Enterprises, December 12, 2026.\n        Software development services.\n        Total: 500 USD.\n        ",
+            "expected": {
+                "invoice_number": "INV-101",
+                "vendor": "TechNova Solutions",
+                "customer": "ABC Enterprises",
+                "invoice_date": "2026-12-12",
+                "description": "software development services",
+                "currency": "USD",
+                "total_amount": 500.0
+            },
+            "raw_output": "```json\n{\n  \"invoice_number\": \"INV-101\",\n  \"vendor\": \"TechNova Solutions\",\n  \"customer\": \"ABC Enterprises\",\n  \"invoice_date\": \"December 12, 2026\",\n  \"description\": \"Software development services\",\n  \"currency\": \"USD\",\n  \"total_amount\": 500\n}\n```",
+            "extracted": {
+                "invoice_number": "INV-101",
+                "vendor": "TechNova Solutions",
+                "customer": "ABC Enterprises",
+                "invoice_date": "December 12, 2026",
+                "description": "Software development services",
+                "currency": "USD",
+                "total_amount": 500
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": false,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 85.71,
+            "prompt_tokens": 102,
+            "completion_tokens": 89,
+            "total_tokens": 191,
+            "latency_seconds": 1.312
+        },
+        {
+            "test_id": 2,
+            "prompt_version": "v1",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-102.\n        Vendor: Cloud Systems.\n        Customer: Digital Corp.\n        Date: 10 December 2026.\n        Service: cloud hosting.\n        Amount: INR 25000.\n        ",
+            "expected": {
+                "invoice_number": "INV-102",
+                "vendor": "Cloud Systems",
+                "customer": "Digital Corp",
+                "invoice_date": "2026-12-10",
+                "description": "cloud hosting",
+                "currency": "INR",
+                "total_amount": 25000.0
+            },
+            "raw_output": "```json\n{\n  \"invoice_number\": \"INV-102\",\n  \"vendor\": \"Cloud Systems\",\n  \"customer\": \"Digital Corp\",\n  \"invoice_date\": \"10 December 2026\",\n  \"description\": \"cloud hosting\",\n  \"currency\": \"INR\",\n  \"total_amount\": 25000\n}\n```",
+            "extracted": {
+                "invoice_number": "INV-102",
+                "vendor": "Cloud Systems",
+                "customer": "Digital Corp",
+                "invoice_date": "10 December 2026",
+                "description": "cloud hosting",
+                "currency": "INR",
+                "total_amount": 25000
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": false,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 85.71,
+            "prompt_tokens": 113,
+            "completion_tokens": 87,
+            "total_tokens": 200,
+            "latency_seconds": 0.768
+        },
+        {
+            "test_id": 3,
+            "prompt_version": "v1",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-103 issued by DataWorks\n        to Global Enterprises on 2026-12-08.\n        Description: database maintenance.\n        Total payable: 750 EUR.\n        ",
+            "expected": {
+                "invoice_number": "INV-103",
+                "vendor": "DataWorks",
+                "customer": "Global Enterprises",
+                "invoice_date": "2026-12-08",
+                "description": "database maintenance",
+                "currency": "EUR",
+                "total_amount": 750.0
+            },
+            "raw_output": "```json\n{\n  \"invoice_number\": \"INV-103\",\n  \"vendor\": \"DataWorks\",\n  \"customer\": \"Global Enterprises\",\n  \"invoice_date\": \"2026-12-08\",\n  \"description\": \"database maintenance\",\n  \"currency\": \"EUR\",\n  \"total_amount\": 750\n}\n```",
+            "extracted": {
+                "invoice_number": "INV-103",
+                "vendor": "DataWorks",
+                "customer": "Global Enterprises",
+                "invoice_date": "2026-12-08",
+                "description": "database maintenance",
+                "currency": "EUR",
+                "total_amount": 750
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": true,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 100.0,
+            "prompt_tokens": 105,
+            "completion_tokens": 87,
+            "total_tokens": 192,
+            "latency_seconds": 4.149
+        },
+        {
+            "test_id": 4,
+            "prompt_version": "v1",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-104 from SecureNet.\n        Issued on December 5, 2026.\n        Service: security audit.\n        Total: 1200 USD.\n        Customer information is unavailable.\n        ",
+            "expected": {
+                "invoice_number": "INV-104",
+                "vendor": "SecureNet",
+                "customer": null,
+                "invoice_date": "2026-12-05",
+                "description": "security audit",
+                "currency": "USD",
+                "total_amount": 1200.0
+            },
+            "raw_output": "```json\n{\n  \"invoice_number\": \"INV-104\",\n  \"vendor\": \"SecureNet\",\n  \"customer\": null,\n  \"invoice_date\": \"December 5, 2026\",\n  \"description\": \"security audit\",\n  \"currency\": \"USD\",\n  \"total_amount\": 1200\n}\n```",
+            "extracted": {
+                "invoice_number": "INV-104",
+                "vendor": "SecureNet",
+                "customer": null,
+                "invoice_date": "December 5, 2026",
+                "description": "security audit",
+                "currency": "USD",
+                "total_amount": 1200
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": false,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 85.71,
+            "prompt_tokens": 108,
+            "completion_tokens": 85,
+            "total_tokens": 193,
+            "latency_seconds": 2.651
+        },
+        {
+            "test_id": 5,
+            "prompt_version": "v1",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Supplier: Quantum Software\n        Client: Apex Technologies\n        Reference: INV-105\n        Issued: 02-Dec-2026\n        Work completed: application testing\n        Final amount payable: $350.50 USD\n        ",
+            "expected": {
+                "invoice_number": "INV-105",
+                "vendor": "Quantum Software",
+                "customer": "Apex Technologies",
+                "invoice_date": "2026-12-02",
+                "description": "application testing",
+                "currency": "USD",
+                "total_amount": 350.5
+            },
+            "raw_output": "```json\n{\n  \"invoice_number\": \"INV-105\",\n  \"vendor\": \"Quantum Software\",\n  \"customer\": \"Apex Technologies\",\n  \"invoice_date\": \"02-Dec-2026\",\n  \"description\": \"application testing\",\n  \"currency\": \"USD\",\n  \"total_amount\": 350.50\n}\n```",
+            "extracted": {
+                "invoice_number": "INV-105",
+                "vendor": "Quantum Software",
+                "customer": "Apex Technologies",
+                "invoice_date": "02-Dec-2026",
+                "description": "application testing",
+                "currency": "USD",
+                "total_amount": 350.5
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": false,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 85.71,
+            "prompt_tokens": 113,
+            "completion_tokens": 89,
+            "total_tokens": 202,
+            "latency_seconds": 0.953
+        },
+        {
+            "test_id": 1,
+            "prompt_version": "v2",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-101 from TechNova Solutions\n        to ABC Enterprises, December 12, 2026.\n        Software development services.\n        Total: 500 USD.\n        ",
+            "expected": {
+                "invoice_number": "INV-101",
+                "vendor": "TechNova Solutions",
+                "customer": "ABC Enterprises",
+                "invoice_date": "2026-12-12",
+                "description": "software development services",
+                "currency": "USD",
+                "total_amount": 500.0
+            },
+            "raw_output": "{\n    \"invoice_number\": \"INV-101\",\n    \"vendor\": \"TechNova Solutions\",\n    \"customer\": \"ABC Enterprises\",\n    \"invoice_date\": \"2026-12-12\",\n    \"description\": \"Software development services\",\n    \"currency\": \"USD\",\n    \"total_amount\": 500.0\n}",
+            "extracted": {
+                "invoice_number": "INV-101",
+                "vendor": "TechNova Solutions",
+                "customer": "ABC Enterprises",
+                "invoice_date": "2026-12-12",
+                "description": "Software development services",
+                "currency": "USD",
+                "total_amount": 500.0
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": true,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 100.0,
+            "prompt_tokens": 538,
+            "completion_tokens": 86,
+            "total_tokens": 624,
+            "latency_seconds": 2.757
+        },
+        {
+            "test_id": 2,
+            "prompt_version": "v2",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-102.\n        Vendor: Cloud Systems.\n        Customer: Digital Corp.\n        Date: 10 December 2026.\n        Service: cloud hosting.\n        Amount: INR 25000.\n        ",
+            "expected": {
+                "invoice_number": "INV-102",
+                "vendor": "Cloud Systems",
+                "customer": "Digital Corp",
+                "invoice_date": "2026-12-10",
+                "description": "cloud hosting",
+                "currency": "INR",
+                "total_amount": 25000.0
+            },
+            "raw_output": "{\n    \"invoice_number\": \"INV-102\",\n    \"vendor\": \"Cloud Systems\",\n    \"customer\": \"Digital Corp\",\n    \"invoice_date\": \"2026-12-10\",\n    \"description\": \"cloud hosting\",\n    \"currency\": \"INR\",\n    \"total_amount\": 25000.0\n}",
+            "extracted": {
+                "invoice_number": "INV-102",
+                "vendor": "Cloud Systems",
+                "customer": "Digital Corp",
+                "invoice_date": "2026-12-10",
+                "description": "cloud hosting",
+                "currency": "INR",
+                "total_amount": 25000.0
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": true,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 100.0,
+            "prompt_tokens": 549,
+            "completion_tokens": 86,
+            "total_tokens": 635,
+            "latency_seconds": 0.979
+        },
+        {
+            "test_id": 3,
+            "prompt_version": "v2",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-103 issued by DataWorks\n        to Global Enterprises on 2026-12-08.\n        Description: database maintenance.\n        Total payable: 750 EUR.\n        ",
+            "expected": {
+                "invoice_number": "INV-103",
+                "vendor": "DataWorks",
+                "customer": "Global Enterprises",
+                "invoice_date": "2026-12-08",
+                "description": "database maintenance",
+                "currency": "EUR",
+                "total_amount": 750.0
+            },
+            "raw_output": "{\n    \"invoice_number\": \"INV-103\",\n    \"vendor\": \"DataWorks\",\n    \"customer\": \"Global Enterprises\",\n    \"invoice_date\": \"2026-12-08\",\n    \"description\": \"database maintenance\",\n    \"currency\": \"EUR\",\n    \"total_amount\": 750.0\n}",
+            "extracted": {
+                "invoice_number": "INV-103",
+                "vendor": "DataWorks",
+                "customer": "Global Enterprises",
+                "invoice_date": "2026-12-08",
+                "description": "database maintenance",
+                "currency": "EUR",
+                "total_amount": 750.0
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": true,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 100.0,
+            "prompt_tokens": 541,
+            "completion_tokens": 84,
+            "total_tokens": 625,
+            "latency_seconds": 3.778
+        },
+        {
+            "test_id": 4,
+            "prompt_version": "v2",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Invoice INV-104 from SecureNet.\n        Issued on December 5, 2026.\n        Service: security audit.\n        Total: 1200 USD.\n        Customer information is unavailable.\n        ",
+            "expected": {
+                "invoice_number": "INV-104",
+                "vendor": "SecureNet",
+                "customer": null,
+                "invoice_date": "2026-12-05",
+                "description": "security audit",
+                "currency": "USD",
+                "total_amount": 1200.0
+            },
+            "raw_output": "{\n    \"invoice_number\": \"INV-104\",\n    \"vendor\": \"SecureNet\",\n    \"customer\": null,\n    \"invoice_date\": \"2026-12-05\",\n    \"description\": \"security audit\",\n    \"currency\": \"USD\",\n    \"total_amount\": 1200.0\n}",
+            "extracted": {
+                "invoice_number": "INV-104",
+                "vendor": "SecureNet",
+                "customer": null,
+                "invoice_date": "2026-12-05",
+                "description": "security audit",
+                "currency": "USD",
+                "total_amount": 1200.0
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": true,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 100.0,
+            "prompt_tokens": 544,
+            "completion_tokens": 83,
+            "total_tokens": 627,
+            "latency_seconds": 3.353
+        },
+        {
+            "test_id": 5,
+            "prompt_version": "v2",
+            "model": "gemini-3.1-flash-lite",
+            "input": "\n        Supplier: Quantum Software\n        Client: Apex Technologies\n        Reference: INV-105\n        Issued: 02-Dec-2026\n        Work completed: application testing\n        Final amount payable: $350.50 USD\n        ",
+            "expected": {
+                "invoice_number": "INV-105",
+                "vendor": "Quantum Software",
+                "customer": "Apex Technologies",
+                "invoice_date": "2026-12-02",
+                "description": "application testing",
+                "currency": "USD",
+                "total_amount": 350.5
+            },
+            "raw_output": "{\n    \"invoice_number\": \"INV-105\",\n    \"vendor\": \"Quantum Software\",\n    \"customer\": \"Apex Technologies\",\n    \"invoice_date\": \"2026-12-02\",\n    \"description\": \"application testing\",\n    \"currency\": \"USD\",\n    \"total_amount\": 350.5\n}",
+            "extracted": {
+                "invoice_number": "INV-105",
+                "vendor": "Quantum Software",
+                "customer": "Apex Technologies",
+                "invoice_date": "2026-12-02",
+                "description": "application testing",
+                "currency": "USD",
+                "total_amount": 350.5
+            },
+            "field_results": {
+                "invoice_number": true,
+                "vendor": true,
+                "customer": true,
+                "invoice_date": true,
+                "description": true,
+                "currency": true,
+                "total_amount": true
+            },
+            "accuracy": 100.0,
+            "prompt_tokens": 549,
+            "completion_tokens": 84,
+            "total_tokens": 633,
+            "latency_seconds": 1.049
+        }
+    ]
+}
